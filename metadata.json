@@ -1,0 +1,10 @@
+{
+  "name": "FoodGrade AI",
+  "description": "Automated AI food quality inspection, freshness scoring, defect detection, and agricultural grading platform.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
